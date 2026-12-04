@@ -1,14 +1,11 @@
-# Prashant Rai — Portfolio Website
+# Prashant Rai | Portfolio
 
-A responsive single-page portfolio built using HTML and CSS, based on the uploaded resume.
+3D personal portfolio for an MBA (Business Analytics) student. One `index.html` plus a `certs/` folder of certificate images. Built with Three.js and GSAP loaded from a CDN.
 
-## Publish using GitHub Pages
-1. Create a public GitHub repository named `portfolio` (or `prashant-rai-portfolio`) under **Prashantrai21**.
-2. Upload `index.html` and this `README.md` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, select **Deploy from a branch**.
-5. Choose branch `main` and folder `/ (root)`, then Save.
-6. Your site will publish at a URL similar to `https://prashantrai21.github.io/portfolio/`.
+Live site: https://prashantrai21.github.io/portfolio/
 
-## Update
-Edit `index.html` to add project cards, dashboard screenshots, project links, or updated details.
+## Edit content
+Open the site with `?edit` at the end of the address to show the Edit button. Edits save only in that browser, so use "Copy content JSON" and send the JSON to be built into `index.html`.
+
+## Publish
+Settings > Pages > Deploy from a branch > `main` / root.
