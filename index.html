@@ -460,6 +460,9 @@ const DEFAULT={
     {years:'',title:'Schooling',org:'Army Public School',note:''}
   ],
   certs:[
+    {name:'ADCA: Advanced Diploma in Computer Application',org:'IT-Expert Computer Training Institute',date:'Issued 29 Apr 2022',extra:'12 months, Apr 2021 to Apr 2022, Grade A',url:'certs/adca.jpg'},
+    {name:'DCAA: Diploma in Computer Application and Accounting',org:'Rajeev Gandhi Computer Saksharta Mission',date:'Issued 2 Jul 2024',extra:'Jan to Jun 2024, Grade A',url:'certs/dcaa.jpg'},
+    {name:'Python Language',org:'IT-Expert Computer Training Institute',date:'Issued 22 May 2026',extra:'2 months, Mar to May 2026, Grade A',url:'certs/python.jpg'},
     {name:'AI Literacy Essentials',org:'Ernst & Young Associates LLP',date:'16 Sep 2026',extra:'eLearning programme, 2 hours',url:'certs/ai-literacy-essentials.jpg'},
     {name:'AI for Productivity',org:'Ernst & Young Associates LLP',date:'19 Sep 2026',extra:'eLearning programme, 2 hours',url:'certs/ai-for-productivity.jpg'},
     {name:'Prompt Engineering for Study and Work',org:'Ernst & Young Associates LLP',date:'2 Oct 2026',extra:'eLearning programme, 2 hours',url:'certs/prompt-engineering-study-work.jpg'},
@@ -470,10 +473,7 @@ const DEFAULT={
     {name:'Agentic AI',org:'Ernst & Young Associates LLP',date:'11 Nov 2026',extra:'eLearning programme, 2 hours',url:'certs/agentic-ai.jpg'},
     {name:'Entrepreneurship & Innovation',org:'Ernst & Young Associates LLP',date:'12 Nov 2026',extra:'eLearning programme, 2 hours',url:'certs/entrepreneurship-innovation.jpg'},
     {name:'Responsible AI & Ethics',org:'Ernst & Young Associates LLP',date:'16 Nov 2026',extra:'eLearning programme, 2 hours',url:'certs/responsible-ai-ethics.jpg'},
-    {name:'AI for Career Readiness',org:'Ernst & Young Associates LLP',date:'27 Nov 2026',extra:'eLearning programme, 2 hours',url:'certs/ai-for-career-readiness.jpg'},
-    {name:'Python',org:'',date:'',extra:'',url:''},
-    {name:'ADCA',org:'',date:'',extra:'',url:''},
-    {name:'DCAA',org:'',date:'',extra:'',url:''}
+    {name:'AI for Career Readiness',org:'Ernst & Young Associates LLP',date:'27 Nov 2026',extra:'eLearning programme, 2 hours',url:'certs/ai-for-career-readiness.jpg'}
   ],
   exp:[
     {when:'2025',role:'Business Analytics Intern',org:'Codec Technologies',note:''},
@@ -487,11 +487,11 @@ const DEFAULT={
   ],
   projects:[],
   resume:{intro:'I am Prashant, an MBA student in Business Analytics. I combine finance training, Python, SQL and Power BI with business thinking. My resume covers my education, internships, certifications and tools.'},
-  contact:{email:'',phone:'',loc:'Noida, India'}
+  contact:{email:'raiprashant553@gmail.com',phone:'8840559526',loc:'Noida, India'}
 };
 
 /* ===== state ===== */
-const KEY='prashant-portfolio-v2';
+const KEY='prashant-portfolio-v3';
 const clone=o=>JSON.parse(JSON.stringify(o));
 let S=load(), editing=false, filter='All';
 function load(){try{const r=localStorage.getItem(KEY);if(r){return Object.assign(clone(DEFAULT),JSON.parse(r));}}catch(e){}return clone(DEFAULT);}
