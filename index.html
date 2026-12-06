@@ -13,24 +13,16 @@
 <style>
 /* Layout: floating pill nav over a fixed 3D scene (network -> warehouse -> dashboard); content in glass panels on a pale blue ground. */
 :root{
-  --bg:#F2F7FD; --ink:#0A1A2F; --ink2:#3A4E66; --mute:#546880;
+  --bg:#FAF8F3; --ink:#1F1E1A; --ink2:#4B4841; --mute:#6A665D;
   --blue:#1B63F5; --cyan:#12B8DC; --teal:#0FA89A;
-  --line:rgba(10,26,47,.11); --glass:rgba(255,255,255,.68); --glass2:rgba(255,255,255,.88);
-  --shadow:0 22px 50px -26px rgba(16,64,150,.38);
+  --line:rgba(31,30,26,.12); --glass:rgba(255,255,255,.62); --glass2:rgba(255,255,255,.86);
+  --shadow:0 22px 50px -28px rgba(70,56,30,.28);
   --btn1:#1B63F5; --btn2:#0A74C2; --btn-ink:#ffffff;
   --grad:linear-gradient(110deg,#1B63F5 0%,#12B8DC 62%,#0FA89A 100%);
-  --mesh1:rgba(27,99,245,.14); --mesh2:rgba(18,184,220,.16); --mesh3:rgba(15,168,154,.12);
+  --mesh1:rgba(27,99,245,.08); --mesh2:rgba(18,184,220,.09); --mesh3:rgba(15,168,154,.07);
+  color-scheme:light;
   --display:'Sora','Manrope',system-ui,sans-serif; --body:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#050D19; --ink:#EAF2FC; --ink2:#B6C6DA; --mute:#93A7BE;
-  --blue:#5B9BFF; --cyan:#37D0F0; --teal:#2CD0BE;
-  --line:rgba(234,242,252,.13); --glass:rgba(12,26,46,.62); --glass2:rgba(18,36,62,.82);
-  --shadow:0 22px 50px -26px rgba(0,0,0,.8);
-  --btn1:#5B9BFF; --btn2:#37D0F0; --btn-ink:#04101F;
-  --grad:linear-gradient(110deg,#5B9BFF 0%,#37D0F0 62%,#2CD0BE 100%);
-  --mesh1:rgba(91,155,255,.16); --mesh2:rgba(55,208,240,.12); --mesh3:rgba(44,208,190,.1);
-  color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#050D19; --ink:#EAF2FC; --ink2:#B6C6DA; --mute:#93A7BE;
   --blue:#5B9BFF; --cyan:#37D0F0; --teal:#2CD0BE;
@@ -58,7 +50,7 @@ a{color:inherit}
 
 /* backdrop */
 #fallbackBg{position:fixed;inset:0;z-index:0;pointer-events:none;
-  background:radial-gradient(60% 50% at 78% 28%,var(--mesh1),transparent 70%),radial-gradient(50% 40% at 15% 70%,var(--mesh2),transparent 70%),radial-gradient(40% 40% at 60% 95%,var(--mesh3),transparent 70%)}
+  background:none}
 #scene{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;display:block}
 main,footer,.nav,#menu{position:relative;z-index:2}
 
