@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Prashant Rai","jobTitle":"MBA student, Business Analytics","alumniOf":"IMS Noida","affiliation":"Lovely Professional University","sameAs":["https://www.linkedin.com/in/prashantrai2002"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Prashant Rai","jobTitle":"MBA student, Business Analytics","alumniOf":"IMS Noida","affiliation":"Lovely Professional University","sameAs":["https://www.linkedin.com/in/rai-prashant"]}</script>
 <style>
 /* Layout: floating pill nav over a fixed 3D scene (network -> warehouse -> dashboard); content in glass panels on a pale blue ground. */
 :root{
@@ -385,7 +385,7 @@ footer{max-width:1180px;margin:0 auto;padding:2.5rem 0 3.5rem;border-top:1px sol
       <span class="eyebrow">Contact</span>
       <h2 id="conH">Let's Create Something Meaningful Together.</h2>
       <ul class="rows" id="rows"></ul>
-      <a class="btn" href="https://www.linkedin.com/in/prashantrai2002" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      <a class="btn" href="https://www.linkedin.com/in/rai-prashant" target="_blank" rel="noopener">Connect on LinkedIn</a>
     </div>
     <form class="glass rv" id="form" novalidate>
       <label for="fName">Name<input id="fName" name="name" autocomplete="name" required placeholder="Your name"></label>
@@ -437,7 +437,7 @@ const clamp=(v,a,b)=>Math.min(b,Math.max(a,v));
 const CONFIG={
   showEditor:/[?&]edit\b/.test(location.search),  // Edit button shows only when the address ends with ?edit
   formEndpoint:'',      // e.g. a Formspree URL; leave empty to use the copy-message fallback
-  linkedin:'https://www.linkedin.com/in/prashantrai2002'
+  linkedin:'https://www.linkedin.com/in/rai-prashant'
 };
 
 /* ===== EDIT ME: content (also editable live in Edit mode) ===== */
@@ -575,7 +575,7 @@ function rContact(){
   const c=S.contact, rows=[];
   const row=(k,ico,label,html,cp)=>`<li class="glass row"><span class="ico">${ICON[ico]}</span><div><small>${label}</small>${html}</div>${cp?'<button class="cp" type="button" data-copy="'+esc(cp)+'">Copy</button>':''}</li>`;
   if(c.email||editing)rows.push(row('email','mail','Email',b('contact.email','Professional email'),c.email));
-  rows.push(row('li','link','LinkedIn',`<a href="${CONFIG.linkedin}" target="_blank" rel="noopener">linkedin.com/in/prashantrai2002</a>`,''));
+  rows.push(row('li','link','LinkedIn',`<a href="${CONFIG.linkedin}" target="_blank" rel="noopener">linkedin.com/in/rai-prashant</a>`,''));
   if(c.loc||editing)rows.push(row('loc','pin','Location',b('contact.loc','Location'),''));
   if(c.phone||editing)rows.push(row('ph','phone','Phone',b('contact.phone','Phone number'),c.phone));
   $('#rows').innerHTML=rows.join('');
